@@ -18,7 +18,7 @@ chmod u-w /etc/sudoers
 aptitude install locales
 dpkg-reconfigure locales
 
-aptitude install fcitx fcitx-frontend-all fcitx-module-x11
+aptitude install fcitx fcitx-frontend-all fcitx-module-x11 
 apt-get install ttf-arphic-uming 
 apt-get install xfonts-intl-chinese 
 apt-get install xfonts-wqy  
