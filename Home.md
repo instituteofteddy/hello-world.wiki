@@ -56,5 +56,7 @@ Welcome to the hello-world wiki!
 `easy_install python3-pip`
 
 `pip install python-memcached`
+
 `/usr/local/bin/pip install vpython`
+
 `/usr/local/bin/pip install vpython --upgrade`
