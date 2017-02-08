@@ -6,6 +6,8 @@ Welcome to the hello-world wiki!
 `aptitude update`
 `aptitude upgrade`
 `aptitude dist-upgrade`
+***
+
 ## vim
 `aptitude install vim`
 ## sudo 
