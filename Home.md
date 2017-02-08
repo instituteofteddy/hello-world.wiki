@@ -60,3 +60,5 @@ Welcome to the hello-world wiki!
 `/usr/local/bin/pip install vpython`
 
 `/usr/local/bin/pip install vpython --upgrade`
+
+`sudo apt-get install python-visual `
