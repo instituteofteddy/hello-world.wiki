@@ -17,6 +17,8 @@ Welcome to the hello-world wiki!
 ## sudo 
 `apt-get install sudo`
 
+`chmod u-w /etc/sudoers`
+
 `vim /etc/sudoers`
 
 `chmod u-w /etc/sudoers`
