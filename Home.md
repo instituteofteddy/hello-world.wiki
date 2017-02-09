@@ -16,9 +16,7 @@ Welcome to the hello-world wiki!
 `aptitude install vim`
 ## sudo 
 
-# issue
-## gnome-terminal start up error
-`dbus-launch gnome-terminal`
+
 `apt-get install sudo`
 
 `chmod u-w /etc/sudoers`
@@ -68,3 +66,7 @@ Welcome to the hello-world wiki!
 `/usr/local/bin/pip install vpython --upgrade`
 
 `sudo apt-get install python-visual `
+
+# issue
+## gnome-terminal start up error
+`dbus-launch gnome-terminal`
