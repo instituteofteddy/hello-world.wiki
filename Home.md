@@ -15,6 +15,10 @@ Welcome to the hello-world wiki!
 ## vim
 `aptitude install vim`
 ## sudo 
+
+# issue
+## gnome-terminal start up error
+`dbus-launch gnome-terminal`
 `apt-get install sudo`
 
 `chmod u-w /etc/sudoers`
