@@ -51,11 +51,13 @@ Welcome to the hello-world wiki!
 ## git
 `aptitude install git`
 ## pip and vpython
-`aptitude install ipython python2.7-dev`
+`sudo apt-get install python-setuptools python-dev build-essential`
+
+`sudo aptitude insall libboost-python-dev`
 
 `apt-get install python-mysqldb`
 
-`esay_install python-pip`
+`easy_install python-pip`
 
 `easy_install python3-pip`
 
@@ -66,6 +68,14 @@ Welcome to the hello-world wiki!
 `/usr/local/bin/pip install vpython --upgrade`
 
 `sudo apt-get install python-visual `
+## other python package
+`sudo aptitude install libfreetype6-dev libpng-dev`
+
+`aptitude install build-dep python-matplotlib`
+
+`sudo aptitude install pkg-config`
+
+`sudo pip install matplotlib --upgrade`
 
 # issue
 ## gnome-terminal start up error
