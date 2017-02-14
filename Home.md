@@ -69,6 +69,8 @@ Welcome to the hello-world wiki!
 
 `sudo apt-get install python-visual `
 ## other python package
+
+### matplotlib
 `sudo aptitude install libfreetype6-dev libpng-dev`
 
 `aptitude install build-dep python-matplotlib`
@@ -77,6 +79,35 @@ Welcome to the hello-world wiki!
 
 `sudo pip install matplotlib --upgrade`
 
+### mayavi
+`sudo aptitude install python-vtk`
+`python -c "import vtk`
+`sudo pip install mayavi`
+
+### Mpmath:
+`sudo pip install mpmath`
+### Pandas
+`sudo pip install pandas`
+### PIL
+
+### PyVISA
+`sudo pip install pyvisa`
+
+
+### SciPy
+`sudo aptitude install python-scipy`
+### Sphinx
+`sudo aptitude install python-sphinx`
+
+### SWIG
+### SyFi
+` sudo aptitude install python-syfi`
+
+### SymPy
+`sudo aptitude install python-sympy`
+### VisIt
+`sudo pip install visit`
+### SciKits
 # issue
 ## gnome-terminal start up error
 `dbus-launch gnome-terminal`
