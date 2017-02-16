@@ -110,12 +110,21 @@ Welcome to the hello-world wiki!
 ### VisIt
 `sudo pip install visit`
 ### SciKits
+
+### ipython notebook
+`sudo aptitude install libffi-dev`
+`sudo aptitude install libssl-dev`
+`sudo pip install paramiko`
+`sudo pip install ipython update`
+`sudo pip install jupyter`
+`sudo pip install ivisual`
+
 # issue
 ## gnome-terminal start up error
 `dbus-launch gnome-terminal`
 ## pip fails with 'ImportError: No module named packaging.version'
 `sudo -i`
-`apt-get purge -y python3-pip`
+`apt-get purge -y python-pip`
 `wget https://bootstrap.pypa.io/get-pip.py`
-`python3 ./get-pip.py`
-`apt-get install python3-pip`
+`python ./get-pip.py`
+`apt-get install python-pip`
