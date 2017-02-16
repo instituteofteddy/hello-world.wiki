@@ -113,3 +113,9 @@ Welcome to the hello-world wiki!
 # issue
 ## gnome-terminal start up error
 `dbus-launch gnome-terminal`
+## pip fails with 'ImportError: No module named packaging.version'
+`sudo -i`
+`apt-get purge -y python3-pip`
+`wget https://bootstrap.pypa.io/get-pip.py`
+`python3 ./get-pip.py`
+`apt-get install python3-pip`
