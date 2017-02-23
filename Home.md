@@ -81,9 +81,11 @@ Welcome to the hello-world wiki!
 
 ### mayavi
 `sudo aptitude install python-vtk`
+
 ` aptitude install python-wxgtk3.0 python-wxgtk3.0-dev`
 
 `python -c "import vtk`
+
 `sudo pip install mayavi`
 
 ### Mpmath:
