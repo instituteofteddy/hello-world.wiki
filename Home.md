@@ -56,10 +56,21 @@ Welcome to the hello-world wiki!
 `sudo aptitude insall libboost-python-dev`
 
 `apt-get install python-mysqldb`
+### pip
 
 `easy_install python-pip`
 
 `easy_install python3-pip`
+### ~/.pip/pip.conf
+
+`[global]`
+`timeout = 6000`
+`index-url = http://e.pypi.python.org/simple`
+`[install]`
+`use-mirrors = true`
+`mirrors = http://e.pypi.python.org`
+
+### other content using pip
 
 `pip install python-memcached`
 
