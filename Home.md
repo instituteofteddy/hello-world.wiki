@@ -64,11 +64,17 @@ Welcome to the hello-world wiki!
 ### ~/.pip/pip.conf
 
 `[global]`
+
 `timeout = 6000`
+
 `index-url = http://e.pypi.python.org/simple`
+
 `[install]`
+
 `use-mirrors = true`
+
 `mirrors = http://e.pypi.python.org`
+
 
 ### other content using pip
 
