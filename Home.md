@@ -143,6 +143,29 @@ Welcome to the hello-world wiki!
 
 `sudo pip install ivisual`
 
+# java8
+## 1. 添加 Java 8 PPA源
+
+编辑一个新的ppa文件：
+`$ sudo vim /etc/apt/sources.list.d/Java-8-debian.list`
+往文件中添加以下内容：
+
+`deb http://ppa.launchpad.net/webupd8team/java/ubuntu trusty main`
+`deb-src http://ppa.launchpad.net/webupd8team/java/ubuntu trusty main`
+
+然后导入GPG key：
+`$ sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys EEA14886`
+## 2. 安装Java 8
+
+使用以下命令来更新apt缓存并安装java8
+
+`$ sudo apt-get update`
+`$ sudo apt-get install oracle-java8-installer`
+## 3. 配置 JAVA环境
+
+使用以下命令可以快速设置环境变量
+`$ sudo apt-get install oracle-java8-set-default`
+
 # issue
 ## gnome-terminal start up error
 `dbus-launch gnome-terminal`
