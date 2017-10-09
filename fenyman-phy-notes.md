@@ -37,7 +37,7 @@ x/(1/2)g = (2R-x)/x （一秒内，x是匀速飞行的距离， （1/2)g是重�
 ```
 ### 卡文迪什实验：
 
-G=6.67x10<sup>-11</sup>Nm<sup>2</sup>kg<sup>2</sup>
+G=6.67x10<sup>-11</sup>Nm<sup>2</sup>/kg<sup>2</sup>
 
 ## 1-8 运动
 
