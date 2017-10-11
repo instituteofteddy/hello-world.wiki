@@ -16,9 +16,9 @@
 
 > T = 0.5mv<sup>2</sup> = 0.5Iω<sup>2</sup>
 
-> F = dP/dt   τ = dL/dt 
+> F = dP/dt ............  τ = dL/dt 
 
-> F = ma      τ
+> F = ma    ............  τ =
 
 ### 质心
 
